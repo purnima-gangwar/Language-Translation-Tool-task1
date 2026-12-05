@@ -13,8 +13,5 @@ Artificial Intelligence based web application
 - JavaScript
 - Translation API
 
-
-
-
 👩‍💻 Author: Purnima Gangwar
   * Thank you!
