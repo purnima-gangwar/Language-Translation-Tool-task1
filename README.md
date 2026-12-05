@@ -1,4 +1,5 @@
 # Language Translation Tool
+Artificial Intelligence based web application
 
  ## 🚀 Features:
 - Translate text between multiple languages
@@ -13,7 +14,7 @@
 - Translation API
 
 
-Artificial Intelligence based web application
+
 
 👩‍💻 Author: Purnima Gangwar
   * Thank you!
