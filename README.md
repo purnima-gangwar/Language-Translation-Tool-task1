@@ -13,5 +13,5 @@ Artificial Intelligence based web application
 - JavaScript
 - Translation API
 
-👩‍💻
+
   * Thank you!
