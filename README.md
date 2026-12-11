@@ -1,5 +1,5 @@
 # Language Translation Tool
-Artificial Intelligence based web application
+Artificial Intelligence based web application.
 
  ## 🚀 Features:
 - Translate text between multiple languages
