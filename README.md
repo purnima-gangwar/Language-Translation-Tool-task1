@@ -7,7 +7,7 @@ Artificial Intelligence based web application.
 - Speak button (Text-to-Speech) for audio output
 - User-friendly interface 
 
- ## 🛠️Technologies Used:
+ ## 🛠️Technologies Used
 - HTML
 - CSS
 - JavaScript
